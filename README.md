@@ -27,7 +27,7 @@
 
 ## Tech Stack
 
-### Programming Language
+### Programming Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=c,java,js,python" />
