@@ -53,32 +53,40 @@
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
-### ERP LPS Convent Management System
-
-* Student Management
-* Attendance Tracking
-* Teacher Management
-* Leave Management
-* Result System
-* CSV Export Functionality
-
-**Tech Stack:**
-
-Node.js | Express | MySQL | HTML | CSS | JavaScript
-
----
-
-### Hand Gesture Virtual Mouse
-
-* Control mouse using hand gestures
-* Scroll, click, move cursor using camera
-* Real-time hand tracking
-
-**Tech Stack:**
-
-Python | MediaPipe | OpenCV | PyAutoGUI
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🏫 ERP LPS Convent Management System</h3>
+      <ul>
+        <li>Student & Teacher Management</li>
+        <li>Attendance Tracking & Leave Management</li>
+        <li>Result System with CSV Export Functionality</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🖐️ Hand Gesture Virtual Mouse</h3>
+      <ul>
+        <li>Control mouse cursor using real-time hand gestures</li>
+        <li>Smooth scrolling, clicking, and movement via webcam</li>
+        <li>Low-latency computer vision tracking</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+        <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white" />
+        <img src="https://img.shields.io/badge/PyAutoGUI-FF6F00?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -102,14 +110,18 @@ Python | MediaPipe | OpenCV | PyAutoGUI
 
 <br/>
 
-## Contribution Graph
 ---
 
+## 📈 Contribution Graph
+
 <div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AdarshSingh4455&theme=tokyonight" width="90%" alt="Contribution Summary Graph" />
+</div>
 
-  <!-- Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adarshsingh4455&theme=tokyo-night&hide_border=true&area=true&bg_color=0f172a&color=00c3ff&line=00c3ff&point=ffffff"/>
+<br/>
 
+<div align="center">
+  <img src="https://ghchart.rshah.org/00c3ff/AdarshSingh4455" width="90%" alt="GitHub Contribution Calendar" />
 </div>
 
 
